@@ -1,3 +1,10 @@
+# everdict/run-eval (archived)
+
+> **Retired on 2026-12-02.** Everdict no longer evaluates a push through a CI job. A push to the workspace's
+> managed git is an inbound event that starts a bot's routine, which submits the evaluation, and the commit's
+> status says how it went. The CI link this action relied on and its `/scorecards` API are gone, so this action
+> no longer works against Everdict. See everdict-api's `docs/specs/push-evaluations.md`.
+
 # everdict/run-eval
 
 Fire an [Everdict](https://github.com/everdict/everdict) evaluation from GitHub Actions.
